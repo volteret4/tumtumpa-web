@@ -139,7 +139,7 @@ export const MODULES = [
     what: 'Puntúa cada tema en 12 dimensiones, como alegre o melancólica, y busca después por parecido.', demo: 'rater', replay: true, repos: [{label: 'mix_rater', url: GH + 'mix_rater'}], profile: 'mix_rater'},
   {id: 'mover-mix', label: 'Mover a Mix', group: 'Mix', kind: 'script', tags: ['mix'], short: 'Guarda en Mix el tema que está sonando',
     what: 'Con un atajo de teclado, copia el tema que suena (vía playerctl) a la subcarpeta de Mix que elijas, lista para pinchar en Mixxx.',
-    try: [{label: 'mover_mix_playerctl.py', url: SCRIPTS + 'Musica/MoverMusica/mover_mix_playerctl.py'}], repos: [{label: 'mover_mix', url: GH + 'mover_mix'}], profile: 'mover_mix'},
+    try: [{label: 'mover_mix_playerctl.py', url: GH + 'mover_mix/blob/main/escritorio/mover_mix_playerctl.py'}], repos: [{label: 'mover_mix', url: GH + 'mover_mix'}], profile: 'mover_mix'},
   {id: 'mix-sessions', label: 'Mix Sessions', group: 'Mix', kind: 'public', tags: ['mix'], short: 'Sesiones grabadas, con su lista de temas',
     what: 'Escucha sesiones de mezcla grabadas con Mixxx, con la lista de temas, portadas y el punto exacto en que entra cada uno.',
     try: [{label: 'Escuchar las sesiones', url: PAGES + 'mix_sessions/'}], repos: [{label: 'mix_sessions', url: GH + 'mix_sessions'}], profile: null},
