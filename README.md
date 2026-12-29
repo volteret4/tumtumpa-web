@@ -2,6 +2,8 @@
 
 Herramientas para encontrar, ordenar y escuchar música. Cada una es un repo independiente; este reúne:
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/tumtumpa-web/)
+
 - **El índice público**: <https://volteret4.github.io/tumtumpa-web/>. Pulsa un módulo para saber qué hace, probarlo y llegar a su repo.
 - **Dieta Sonora para navegador**, en [`dieta-sonora/`](dieta-sonora/): guarda los datos en tu navegador y obtiene los discos de Muspy.
 - **Simulaciones**, en [`demo/`](demo/), de los módulos sin versión pública. Usan datos inventados y no se conectan a nada.
@@ -88,6 +90,11 @@ En la web eliges módulos, se clonan los que falten y rellenas sus variables. Se
 Son herramientas para tu red local: casi ninguna tiene usuarios ni contraseña. No las expongas a internet sin un proxy con autenticación por delante. Dieta Sonora, por ejemplo, maneja tus enlaces de descarga personales.
 
 Los `.env` se crean con permisos `600` y están ignorados por git. No los subas.
+
+## Uso
+
+- **Sin instalar nada:** el [índice público](https://volteret4.github.io/tumtumpa-web/) lleva a las versiones para navegador y a las simulaciones de cada módulo.
+- **En tu servidor:** cada módulo se abre en `http://<servidor>:<puerto>`, con los puertos de la [tabla](#módulos-instalables). El uso de cada uno está en el README de su repo.
 
 ## Desarrollo
 
